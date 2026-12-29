@@ -23,7 +23,15 @@ If you are developing a production application, we recommend using TypeScript wi
 - loginsign up
  - sign in /sign up form
  - redirect to browse page
+ routing of app
+ form validation
+ firebase auth
+ create sign up use in firebase
+ signout
+ firebase hosting
+ tmdb apis
 - browse(after authentication)
+created user slice
  - header
  - main movie
   - tailer in background
