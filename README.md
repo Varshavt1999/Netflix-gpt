@@ -30,6 +30,9 @@ If you are developing a production application, we recommend using TypeScript wi
  signout
  firebase hosting
  tmdb apis
+ slice , update store
+ custom hooks
+ react icons
 - browse(after authentication)
 created user slice
  - header
