@@ -8,3 +8,10 @@ export const API_OPTIONS = {
     Authorization: "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI1MjAwMTM4MTdjZTkwYWZiYzQ4ZTRmYzVjYTlkOTU2ZiIsIm5iZiI6MTY1MDk1MTg3Ni44MTQwMDAxLCJzdWIiOiI2MjY3ODZjNDE0MmVmMTAwNjdhYTNkMWEiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.mW14CLm7rnAT_32vcS3rIf1LBsYc74-_eaBsxMwH6II"
   }
 };
+export const IMG_CDN_URL ="https://image.tmdb.org/t/p/w500"
+export const SUPPORTED_LANGUAGES = [
+  { code: "en-US", name: "English" },
+  { code: "hi", name: "Hindi" },
+  { code: "es", name: "Spanish" },
+  { code: "de", name: "German" },
+];

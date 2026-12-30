@@ -44,3 +44,5 @@ created user slice
 - netflixgpt
  - earch bar
  - movie suggestion
+ GPT search feature
+ localization/internationalization (multi-language support)
