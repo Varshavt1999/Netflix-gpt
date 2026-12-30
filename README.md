@@ -46,3 +46,4 @@ created user slice
  - movie suggestion
  GPT search feature
  localization/internationalization (multi-language support)
+ -platform.openai.com

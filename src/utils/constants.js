@@ -15,3 +15,5 @@ export const SUPPORTED_LANGUAGES = [
   { code: "es", name: "Spanish" },
   { code: "de", name: "German" },
 ];
+
+export const OPENAI_KEY = import.meta.env.VITE_OPENAI_KEY;

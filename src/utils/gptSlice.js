@@ -4,14 +4,18 @@ const gptSlice= createSlice({
     name:"gpt",
     initialState:{
         showGptSearch:false,
-        gptSearchResults: null,
+        movieNames: null,
+        movieResults: null,
+
     },
     reducers:{
         toggleGptSearchView:(state)=>{
             state.showGptSearch=!state.showGptSearch;
         },
         addGptSearchResults:(state,action)=>{
-            state.gptSearchResults=action.payload;
+            const {movieNames,movieResults} = action.payload;
+            state.movieNames=movieNames;
+            state.movieResults=movieResults;
         }
     }
 });
