@@ -79,14 +79,15 @@ const Login = () => {
   return (
     <div>
       <Header />
-      <div className="absolute">
+      <div className="absolute inset-0 h-screen overflow-hidden">
         <img
           src={BANNER_IMAGE}
           alt="Netflix Logo"
+          className="h-full w-full object-cover"
         />
       </div>
       <form
-        className="absolute left-1/2 top-1/2 z-10 flex w-11/12 max-w-md -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center gap-4 rounded-md bg-black/80 p-8"
+        className="fixed left-1/2 top-1/2 z-10 flex max-h-[calc(100dvh-6rem)] w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center gap-3 overflow-y-auto rounded-md bg-black/80 p-4 sm:gap-4 sm:p-8"
         onSubmit={handleButtonClick}
       >
         <h1 className="w-full text-left text-3xl font-semibold text-white">

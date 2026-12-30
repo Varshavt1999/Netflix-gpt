@@ -51,15 +51,15 @@ const Header = () => {
     dispatch(changeLanguage(selectedLanguage));
   };
   return (
-    <div className="absolute w-screen left-0 top-0 z-20 px-8 py-2 bg-linear-to-b from-black flex justify-between">
-      <div className="w-44">
+    <div className="absolute left-0 top-0 z-20 flex w-full flex-wrap items-center justify-between gap-x-2 gap-y-1 bg-linear-to-b from-black px-3 py-2 sm:flex-nowrap sm:gap-2 sm:px-8">
+      <div className="w-24 shrink-0 self-start sm:w-36 md:w-44">
         <img src={LOGO} alt="Netflix Logo" />
       </div>
       {user && (
-        <div className="flex gap-4 align-center items-center">
+        <div className="flex min-w-0 flex-1 flex-wrap items-center justify-end gap-1.5 sm:flex-initial sm:gap-4">
           {showGptSearch && (
             <select
-              className="py-2 px-4 bg-white text-black rounded-lg"
+              className="max-w-20 rounded-lg bg-white px-1.5 py-2 text-xs text-black sm:max-w-none sm:px-4 sm:text-base"
               onChange={handleLanguageChange}
             >
               {SUPPORTED_LANGUAGES.map((lang) => (
@@ -71,12 +71,12 @@ const Header = () => {
           )}
 
           <button
-            className="py-2 px-4 bg-purple-800 text-white rounded-lg"
+            className="whitespace-nowrap rounded-lg bg-purple-800 px-2 py-2 text-[11px] text-white sm:px-4 sm:text-base"
             onClick={() => handleGptSearchClick()}
           >
             {showGptSearch ? "Home" : "GPT Search"}
           </button>
-          <div className="w-12 h-12 rounded-sm overflow-hidden">
+          <div className="h-8 w-8 shrink-0 overflow-hidden rounded-sm sm:h-12 sm:w-12">
             <img
               src={user?.photoURL || USER_AVATAR}
               alt={
@@ -89,7 +89,7 @@ const Header = () => {
           </div>
 
           <button
-            className="bg-red-500 px-4 py-2 rounded-md text-white font-bold cursor-pointer"
+            className="whitespace-nowrap rounded-md bg-red-500 px-2 py-2 text-[11px] font-bold text-white cursor-pointer sm:px-4 sm:text-base"
             onClick={() => handleSigout()}
           >
             Sign Out

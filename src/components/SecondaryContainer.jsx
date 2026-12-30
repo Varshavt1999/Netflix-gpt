@@ -7,8 +7,8 @@ const SecondaryContainer = () => {
   if (!movies) return null;
   return (
     movies && (
-      <div className="bg-black">
-        <div className="-mt-52 pl-12 relative z-20">
+      <div className="overflow-hidden bg-black">
+        <div className="relative z-20 -mt-24 pl-3 sm:-mt-36 sm:pl-6 md:-mt-52 md:pl-12">
           <MovieList title="Now Playing" movies={movies?.nowPlayingMovies} />
           <MovieList title="Popular" movies={movies.popularMovies} />
           <MovieList title="Upcoming" movies={movies?.upcomingMovies} />

@@ -53,20 +53,20 @@ const GptSearchBar = () => {
   };
 
   return (
-    <div className="flex justify-center items-center pt-[10%]">
+    <div className="flex items-center justify-center px-4 pt-28 sm:pt-[10%]">
       <form
-        className="flex gap-4 bg-black w-1/2"
+        className="flex w-full min-w-0 gap-2 bg-black sm:w-3/4 sm:gap-4 lg:w-1/2"
         onSubmit={(e) => e.preventDefault()}
       >
         <input
           type="text"
           placeholder={lang[langKey].gptSearchPlaceholder}
-          className="w-full p-4 m-4 col-span-8 rounded-lg text-black bg-white"
+          className="m-2 min-w-0 flex-1 rounded-lg bg-white p-3 text-black sm:m-4 sm:p-4"
           ref={searchText}
         />
         <button
           type="submit"
-          className="text-white px-4 py-2 rounded-lg col-span-4"
+          className="shrink-0 rounded-lg px-3 py-2 text-sm text-white sm:px-4 sm:text-base"
           onClick={handleGptSearchClick}
         >
           {lang[langKey].search}
